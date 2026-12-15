@@ -9,6 +9,6 @@ Bạn không cần biết lập trình. Một skill chỉ là một file văn b�
 bash scripts/check.sh
 ```
 
-3. Thêm một dòng cho skill của bạn vào bảng trong `skills/README.md` (cột "Của ai" ghi handle của bạn). Rồi commit và push như bài đầu tiên ở [START-HERE.md](START-HERE.md).
+3. Ghi tên bạn vào dòng `author:` trong `SKILL.md`. Rồi commit và push như bài đầu tiên ở [START-HERE.md](START-HERE.md).
 
 Hai quy tắc: không sửa skill của người khác, và không để thông tin cá nhân hay dữ liệu thật của công ty trong skill.

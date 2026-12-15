@@ -21,10 +21,4 @@ for d in "$dir"/*/; do
   fi
 done
 
-# Warn (never fail) if this branch touches another student's folder.
-me=$(git config user.name 2>/dev/null | tr 'A-Z' 'a-z')
-if [ -n "$me" ] && git rev-parse origin/main >/dev/null 2>&1; then
-  git diff --name-only origin/main...HEAD 2>/dev/null | awk -F/ '$1=="students"&&$2!="_template"{print $2}' | sort -u |
-  while read -r s; do [ "$s" != "$me" ] && echo "WARN: bạn đang sửa folder students/$s, không phải folder của bạn"; done
-fi
 exit $rc

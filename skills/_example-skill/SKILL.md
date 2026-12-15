@@ -3,6 +3,8 @@
 name: example-skill
 # description: một câu nói skill này làm gì và khi nào dùng. Công cụ AI đọc dòng này để biết lúc nào nên gọi skill.
 description: Skill mẫu để copy. Dùng khi bạn muốn học cách viết một skill mới.
+# author: tên GitHub của bạn.
+author: your-handle
 ---
 
 # Tên skill của bạn

@@ -12,9 +12,9 @@ git pull --rebase
 git push
 ```
 
-## Lỡ sửa file trong folder của người khác
+## Lỡ sửa file của người khác
 
-Đừng commit. Trong GitHub Desktop, bấm chuột phải vào file đó ở cột Changes, chọn Discard changes. Bạn chỉ cần sửa folder mang tên bạn trong `students/`.
+Đừng commit. Trong GitHub Desktop, bấm chuột phải vào file đó ở cột Changes, chọn Discard changes. Bạn chỉ cần thêm file mới của bạn, không sửa file của người khác.
 
 ## Mở file thấy `<<<<<<<` và `>>>>>>>`
 

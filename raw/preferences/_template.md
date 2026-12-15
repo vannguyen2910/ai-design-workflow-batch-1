@@ -1,6 +1,6 @@
 # Preference của tôi
 
-Copy file này sang `students/<handle>/preferences.md` rồi điền. Nó giúp công cụ AI hiểu cách bạn muốn làm việc.
+Copy file này sang `raw/preferences/<handle>.md` rồi điền. Nó giúp công cụ AI hiểu cách bạn muốn làm việc.
 
 - Tôi muốn câu trả lời dài hay ngắn:
 - Tôi dùng ngôn ngữ nào khi làm việc:

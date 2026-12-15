@@ -1,6 +1,8 @@
 # raw
 
-Dữ liệu thô của khoá: transcript và preference. Hiện folder còn trống, cả lớp sẽ cùng thêm vào dần.
+Dữ liệu thô của khoá: transcript, preference, ghi chú. Có dữ liệu gì cứ để lên đây, cả lớp cùng dùng. Hiện folder còn trống, chúng ta sẽ thêm vào dần.
+
+Đặt tên file có handle của bạn, ví dụ `transcripts/phong-van-minh-anh-01.md`, và chỉ thêm file mới, đừng sửa file của người khác.
 
 - `transcripts/`: transcript phỏng vấn, ghi chú buổi học.
 - `preferences/`: `_template.md` là mẫu để bạn tự ghi preference của mình.
