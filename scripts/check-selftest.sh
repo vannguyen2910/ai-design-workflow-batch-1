@@ -24,4 +24,23 @@ bash scripts/check.sh "$T/dup" >/dev/null 2>&1 && { echo "FAIL: duplicate name s
 mk skip _example "name: x"
 bash scripts/check.sh "$T/skip" >/dev/null 2>&1 || { echo "FAIL: _folders should be skipped"; fail=1; }
 
+# folder name must equal frontmatter name
+mk mism Foo "name: other
+description: x"
+bash scripts/check.sh "$T/mism" >/dev/null 2>&1 && { echo "FAIL: folder/name mismatch should fail"; fail=1; }
+
+# CRLF (Windows) files must parse
+mkdir -p "$T/crlf/good"; printf -- "---\r\nname: good\r\ndescription: fine\r\n---\r\nbody\r\n" > "$T/crlf/good/SKILL.md"
+bash scripts/check.sh "$T/crlf" >/dev/null 2>&1 || { echo "FAIL: CRLF file should pass"; fail=1; }
+
+# quoted values must parse
+mk quo good "name: \"good\"
+description: 'fine'"
+bash scripts/check.sh "$T/quo" >/dev/null 2>&1 || { echo "FAIL: quoted values should pass"; fail=1; }
+
+# empty dir passes, and script works from any cwd
+mkdir -p "$T/empty"
+bash scripts/check.sh "$T/empty" >/dev/null 2>&1 || { echo "FAIL: empty dir should pass"; fail=1; }
+ROOT=$(pwd); (cd / && bash "$ROOT/scripts/check.sh" >/dev/null 2>&1) || { echo "FAIL: default dir should work from any cwd"; fail=1; }
+
 [ $fail -eq 0 ] && echo "PASS"; exit $fail

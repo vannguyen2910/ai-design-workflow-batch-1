@@ -8,5 +8,5 @@
 | Push | Đưa các commit trên máy bạn lên GitHub để cả lớp thấy. |
 | Pull | Lấy các commit mới của người khác từ GitHub về máy bạn. |
 | Branch | Một nhánh làm việc. Cả lớp dùng chung nhánh `main`. |
-| Conflict | Hai người sửa cùng một chỗ của cùng một file. Vì mỗi người có folder riêng nên hiếm khi gặp. |
+| Conflict | Hai người sửa cùng một chỗ của cùng một file. Vì mỗi người thêm file riêng nên hiếm khi gặp. |
 | Handle | Tên GitHub của bạn viết thường. Dùng trong tên file của bạn để biết file của ai. |

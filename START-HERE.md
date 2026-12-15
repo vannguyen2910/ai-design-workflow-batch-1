@@ -4,7 +4,7 @@ Sau 5 bước, bạn có một file chào cả lớp của riêng mình trên Gi
 
 Bạn cần một tài khoản GitHub và lời mời vào repo này (Winnie đã gửi qua email). Bạn dùng đường GitHub Desktop (bấm chuột) cho dễ. Ai quen terminal thì dùng khối "Dùng terminal" dưới mỗi bước.
 
-Trong hướng dẫn, `<handle>` là tên GitHub của bạn viết thường, ví dụ `minh-anh`.
+Trong hướng dẫn, `<handle>` là tên GitHub của bạn viết thường, ví dụ `minh-anh`. Khi gõ lệnh, bạn thay cả cụm `<handle>` (kể cả hai dấu `<` `>`) bằng tên của bạn. Ví dụ `hello-<handle>.md` thành `hello-minh-anh.md`. Nếu giữ lại dấu `<` `>`, lệnh sẽ báo lỗi.
 
 ## Bước 1. Cài GitHub Desktop và đăng nhập
 
@@ -52,13 +52,27 @@ Dùng terminal:
 git add raw/hello-<handle>.md
 ```
 
+Nếu Git báo "Please tell me who you are", chạy hai lệnh này một lần (thay bằng tên và email GitHub của bạn), rồi commit lại:
+
+```bash
+git config --global user.name "Ten Cua Ban"
+```
+
+```bash
+git config --global user.email "email@cua-ban.com"
+```
+
 ```bash
 git commit -m "add hello"
 ```
 
 ## Bước 5. Pull rồi Push
 
-Pull là lấy thay đổi mới của cả lớp về máy bạn. Push là đưa thay đổi của bạn lên GitHub. Hãy Pull trước, vì cả lớp cùng push vào một nhánh `main`. Trong GitHub Desktop, bấm Fetch origin, nếu nút đổi thành Pull origin thì bấm Pull, rồi bấm Push origin.
+Pull là lấy thay đổi mới của cả lớp về máy bạn. Push là đưa thay đổi của bạn lên GitHub. Hãy Pull trước, vì cả lớp cùng push vào một nhánh `main`. Trong GitHub Desktop:
+
+1. Bấm Fetch origin.
+2. Nếu nút đổi thành Pull origin thì bấm Pull origin.
+3. Bấm Push origin.
 
 Bạn sẽ thấy: nút Push origin biến mất. Mở repo trên github.com, vào folder `raw` là thấy `hello-<handle>.md` của bạn.
 
