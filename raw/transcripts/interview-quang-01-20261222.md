@@ -1,10 +1,30 @@
 ---
 date_checked: 2026-12-22
 author: Claude (AI agent)
-status: practice example, not evidence
-source: P03_notes.md
+status:
+source: builder's own interview, raw export kept outside the repo
 stage:
 ---
+## Typical person: the student who gets everyone to settle up
+
+*Describes the type of person P03 represents, based on this one interview. It's a working description, not a validated persona. Numbers are turn numbers.*
+
+A Vietnamese university student in the US who travels with a small group of student friends. They share costs through an app, log what they pay straight away, and message the group to settle after the trip.
+
+| | |
+|---|---|
+| **Who** | Vietnamese university student living in the US; also shares household costs in a home of four (006, 036) |
+| **Travels with** | 4–6 friends from university; first trip as a full group, though some had travelled together before (004, 008, 010, 024) |
+| **Typical trip** | Arizona, 4 days and 3 nights, by plane, with a rental car (004, 016) |
+| **Role with money** | One of several payers; starts the settling up (024, 030, 048) |
+| **How they agree** | Nothing said out loud: whoever pays for the group adds it up later and it gets split (010, 020) |
+| **Tools** | An app, probably Tricount; a Google Sheet on an earlier trip (022, 056) |
+| **Habits** | Logs a cost seconds after paying, while friends often wait until they're home (032) |
+| **Settling up** | Messages the group after landing, follows up 1–2 days later, and everyone has paid about 3–4 days after that (048) |
+| **What gets in the way** | The app doesn't show how it reaches the final number, so some friends don't trust it (040, 042, 046). Many small costs get confusing (036). Sheets are awkward on a phone (058) |
+| **In their words** | "có người tin, có người không tin" (042) |
+
+**Not known:** age, budget, and how much P03 paid compared with the others.
 
 ## Interview
 
