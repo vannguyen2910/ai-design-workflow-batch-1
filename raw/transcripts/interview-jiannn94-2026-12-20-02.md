@@ -1,12 +1,36 @@
-# P01 · interview transcript (anonymised)
+# P01 · Interview transcript (anonymised)
 
+- **Participant code:** P01
+- **Contributed by:** jiannn94
 - **Topic:** splitting money on group trips with friends
-- **Participant:** P01 (names replaced with codes; no contact details)
-- **Consent to record:** yes, given verbally at the start of the interview
 - **Interview date:** 2026-12-20
-- **Source:** AI auto-transcript of the recording. Not yet checked word for word against the audio.
+- **Participant background:** 32 years old, works with data (most recently a data engineer)
+- **Group type:** work colleagues (same team), close friends
+- **Participant's money role:** paid for the room (the largest cost); one of several payers
+- **Trips discussed:** Nha Trang, 5 people, 3 days, early or mid this month; earlier family trips
+- **Consent to record:** yes, given verbally at the start of the interview
+- **Source:** AI auto-transcript of the recording
+- **Speaker labels:** Interviewer, P01 = participant
+- **Language:** Vietnamese
+- **Status:** draft, not yet checked word for word against the audio
+- **Last updated:** 2026-12-20
 
 ---
+
+## Summary
+
+- **Trip and group:** 5 people from the same team at work (3 full-time staff, including P01, and 2 interns) went to Nha Trang for 3 days.
+- **Shared costs and how they were split:** P01 booked and paid for the room. One person usually paid for the main meals, small items were paid by whoever was there, and one person booked every Grab and added them up at the end. Before the trip the full-time staff agreed the interns would pay a smaller share. Shared dishes were split by that ratio; when people ordered their own dishes, the payer kept the bill and entered each item. People who didn't eat were left out of that expense. Even a treat for one person was logged.
+- **When money was settled:** no money was pooled in advance. Everything was settled after the trip.
+- **How expenses were recorded:** whoever paid entered the expense in Tricount, usually at the end of the day if they remembered, otherwise someone reminded them. Expenses were forgotten while people were chatting or at long meals.
+- **Settling up after the trip:** Tricount works out the balances as each expense is added and keeps the number of transfers between people as low as possible. After the trip someone posted in the Zalo group that everything was entered. People paid by bank transfer, asking each other for QR codes or bank details. Most paid within 1 to 3 days; the interns waited for payday (about 1 week to 10 days). Everyone was satisfied and nothing was written off.
+- **Tools used:** Tricount: easy, no account needed; one person creates the group and shares the link on Zalo. P01 checks every new expense and looks at the full list. Before that, with family, they used Excel (last about 2 years ago): handy formulas, but it needed a laptop, so during the trip they had to keep notes or receipts and enter everything at the end.
+- **Pain points and wishes:** wants a bank link so people can pay inside the app; Tricount lets you upload a QR image, but people often miss it and ask anyway. Would welcome AI that reads a photo of a receipt. Finds 24/7 GPS tracking intrusive. Does not want to share personal information or location, or let AI read their account number.
+- **Surprises:** the smaller share for interns was agreed before the trip, and paying back was timed around the interns' payday. P01 couldn't think of anything they would do differently next time.
+
+---
+
+## Transcript
 
 > * **Interviewer:** Ok chưa? Mình nói to lên nhá.  
 > * **P01:** Ok.  
