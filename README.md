@@ -6,7 +6,7 @@ A shared repo for the class: upload your transcripts, share AI skills, and pull 
 
 1. Open https://github.com/vannguyen2910/ai-design-workflow-batch-1 and ask your AI tool to clone it (put it next to your project folder, not inside it).
 2. Open the cloned folder in your AI tool.
-3. Put your transcript in `raw/transcripts/`. Put your handle in the file name, for example `interview-minh-anh-01.md`.
+3. Copy `raw/transcripts/_template.md` to `raw/transcripts/interview-<handle>-<number>.md`, for example `interview-minh-anh-01.md`, and fill it in. Your handle is your GitHub name in lowercase. Give the participant a code such as `minh-anh-P01`. The full naming rules are in [raw/README.md](raw/README.md) (Vietnamese).
 4. Ask your AI tool to commit, pull, then push.
 
 ## When everyone has uploaded

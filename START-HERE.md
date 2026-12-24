@@ -87,3 +87,7 @@ git push
 ```
 
 Xong rồi. Bạn đã push thành công lần đầu.
+
+## Tiếp theo: thêm transcript phỏng vấn
+
+Copy `raw/transcripts/_template.md` thành `raw/transcripts/interview-<handle>-01.md`, ví dụ `interview-minh-anh-01.md`, rồi điền vào. Transcript thứ hai của bạn là `-02`. Cách đặt mã người tham gia và cách ẩn danh có trong [raw/README.md](raw/README.md). Xong thì làm lại Bước 4 và Bước 5 với file này.
