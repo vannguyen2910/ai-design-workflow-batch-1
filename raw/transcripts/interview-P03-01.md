@@ -1,36 +1,30 @@
-# P03 · Interview transcript (anonymised)
+# P03 – Ghi chú phỏng vấn
 
-- **Participant code:** P03
-- **Contributed by:** jiannn94
-- **Topic:** splitting money on group trips with friends
-- **Interview date:** 2026-12-22
-- **Participant background:** 30, designer
-- **Group type:** friends who used to work together, known each other about 4 years
-- **Participant's money role:** paid up front for the room and transport; no single bookkeeper
-- **Trips discussed:** Đà Lạt, 3 people, 3 days 2 nights, about 2 weeks before the interview; company trip to Thailand, around 2023; trip to Malaysia with friends, 4–5 years ago
-- **Consent to record:** yes, given verbally at the start of the interview
-- **Source:** AI auto-transcript (Gemini, from the video recording), reformatted by AI using the conventions at the top of the transcript
-- **Speaker labels:** PV = interviewer, NTG = participant
-- **Language:** Vietnamese
-- **Status:** draft, not yet checked word for word against the audio
-- **Last updated:** 2026-12-22
+**Type:** Raw Sources
 
----
+**Version:** v1
 
-## Summary
+**Status:** Draft
 
-- **Trip and group:** 3 friends from a former workplace on a 3-day weekend trip to Đà Lạt. P03 travels with friends about once a year.
-- **Shared costs and how they were split:** P03 booked and paid for the room and transport. Meals were split from the bill at the table by whoever was there. The group made only a rough estimate beforehand and didn't pool money. On the Thailand trip, each person paid for exactly what they had, and a small shared fund covered costs that were about the same for everyone, such as entry tickets.
-- **When money was settled:** meals were paid back on the spot. The room and transport were paid back after check-in. On the Thailand trip, everything outside the fund was settled back in Vietnam.
-- **How expenses were recorded:** nothing was logged on the Đà Lạt trip; P03 only kept the bill or email for the room and transport. On the Thailand trip, costs without a receipt went into iPhone Notes, other receipts were kept, and one person put it all into Excel afterwards.
-- **Settling up after the trip:** always by bank transfer in Vietnam. Friends usually pay within 1–2 days of a message, and P03 has never had to chase anyone. For the Thailand trip, everyone checked the Excel file at the office and paid within about 1–2 days. In Malaysia, they paid each other back in cash.
-- **Tools used:** none on the last trip. Notes and Excel on the Thailand trip. Knows about splitting apps but has never used one. Uses ChatGPT to split restaurant bills.
-- **Pain points and wishes:** would find it a bit awkward to remind a friend twice. Sometimes photographs a bill but can't remember who ordered on it. Wants a button, link or QR code that opens their banking app with the amount filled in, and doesn't want to link a bank account. Fine with AI reading bills and with location reminders.
-- **Surprises:** lets small Grab costs go when they used the ride too, but asks for money back for something they didn't use, such as a friend's entry ticket. Only checks that the total they owe seems reasonable.
+**Written by:** AI
+
+**Depends on:** Bản gỡ băng tự động (Gemini, từ video ghi hình), AI định dạng lại theo quy ước
+
+**Created:** 22/12/2026
+
+**Sources:** P03
+
+**Last Updated:** 22/12/2026
 
 ---
 
-## Transcript
+- **Mã:** P03 (ẩn danh)
+- **Ngày:** 22/12/2026
+- **Vai trò trong nhóm:** ứng tiền trước (phòng, xe); không có người giữ sổ cố định
+- **Loại nhóm:** bạn bè (đồng nghiệp cũ, quen ~4 năm)
+- **Chuyến đi được nhắc tới:** Đà Lạt, 3 người, 3 ngày 2 đêm, ~2 tuần trước phỏng vấn; Thái Lan (company trip, ~2023); Malaysia (bạn bè, 4–5 năm trước)
+
+## Ghi chú gốc
 
 > **Quy ước bản ghi:** giữ đúng thứ tự và nội dung của bản gỡ băng tự động, không tóm tắt, không sắp xếp lại, không sửa từ. Chỉ làm hai việc: (1) đổi nhãn tên người thành **PV** (người phỏng vấn) / **NTG** (người tham gia); (2) thay tên người trong câu nói bằng `[tên]`. Còn lại giữ nguyên, kể cả lỗi nhận dạng giọng nói.
 
@@ -197,3 +191,10 @@
 **PV:** Ok, chị cảm ơn [tên]. Chị đã hỏi đủ những câu hỏi cần rồi. Chị sẽ sử dụng những thông tin này để hỗ trợ phát triển sản phẩm tốt hơn. Thank you em.
 
 **NTG:** Ok, thank you chị.
+
+## Hành vi quan sát được
+
+
+
+## Điều bất ngờ
+

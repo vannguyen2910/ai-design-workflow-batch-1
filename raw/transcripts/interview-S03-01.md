@@ -4,6 +4,8 @@
 
 **Version:** v1
 
+**Status:** Draft
+
 **Written by:** AI
 
 **Depends on:** Bản gỡ băng tự động do người dùng cung cấp trong phiên làm việc 20/12/2026 (chưa đối chiếu từng chữ với ghi âm)
@@ -365,3 +367,11 @@
 **NTG:** Cho tới khi mà thực sự là có một con app gọi là khiến tôi suy nghĩ lại thì chắc nó cũng phải wow lắm đấy.
 
 **PV:** Ok. Thank you. Chắc là cũng hết câu hỏi rồi đấy.
+
+## Hành vi quan sát được
+
+
+
+## Điều bất ngờ
+
+

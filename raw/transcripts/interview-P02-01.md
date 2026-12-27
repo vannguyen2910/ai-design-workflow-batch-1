@@ -1,36 +1,30 @@
-# P02 · Interview transcript (anonymised)
+# P02 – Ghi chú phỏng vấn
 
-- **Participant code:** P02
-- **Contributed by:** jiannn94
-- **Topic:** splitting money on group trips with friends
-- **Interview date:** 2026-12-21
-- **Participant background:** born 1993; job not asked
-- **Group type:** close friends
-- **Participant's money role:** member; no single bookkeeper, people took turns paying
-- **Trips discussed:** Taiwan, 3 people, 6 days, date not asked
-- **Consent to record:** yes, given verbally at the start of the interview
-- **Source:** AI auto-transcript (Gemini, from the video recording), reformatted by AI using the conventions at the top of the transcript
-- **Speaker labels:** PV = interviewer, NTG = participant
-- **Language:** Vietnamese
-- **Status:** draft, not yet checked word for word against the audio
-- **Last updated:** 2026-12-22
+**Type:** Raw Sources
 
----
+**Version:** v1
 
-## Summary
+**Status:** Draft
 
-- **Trip and group:** 3 close friends on a 6-day trip to Taiwan.
-- **Shared costs and how they were split:** one person with a credit card paid up front for the hotel and other large or pre-booked costs. During the trip, whoever had cash handy paid, and people took turns. P02 says 99% was split equally because the group was small, except when someone didn't eat and only had a drink.
-- **When money was settled:** after the trip, usually within 1 week.
-- **How expenses were recorded:** each payer saved the cost in their phone's Notes straight after paying, with what it was for and the place. At the end of the day they combined the notes into one entry in Splitwise, because the free version allows only about 5 entries a day per member. Costs were logged in the local currency.
-- **Settling up after the trip:** quick, because costs had been recorded carefully. Splitwise split the total and converted it to đồng, and they paid by bank transfer outside the app. P02 trusts the app 100% and doesn't recalculate. Nobody had to be chased.
-- **Tools used:** Splitwise for years, out of habit and because it's easy to use. Before that, Notes and adding up by hand. Has never tried Excel or another splitting app.
-- **Pain points and wishes:** doesn't want to pay for a membership for an app used a few times a year, and wants to log freely without going through Notes. Used to dread adding up at the end, because they aren't good at maths. Next time, would have one person pay for everything each day to avoid mix-ups. Scanning receipts with AI sounds super convenient, but they worry a photo could reveal card or bank details. Location reminders feel like too much.
-- **Surprises:** on nights out, P02 often pays more than they used, sometimes much more, and says nothing. P02 sometimes treats everyone and doesn't log it. They still want to see every cost, not only their own, in case one involves them.
+**Written by:** AI
+
+**Depends on:** Bản gỡ băng tự động (Gemini, từ video ghi hình), AI định dạng lại theo quy ước
+
+**Created:** 21/12/2026
+
+**Sources:** P02
+
+**Last Updated:** 22/12/2026
 
 ---
 
-## Transcript
+- **Mã:** P02 (ẩn danh)
+- **Ngày:** 21/12/2026
+- **Vai trò trong nhóm:** thành viên; không có người giữ sổ cố định, mọi người thay phiên trả
+- **Loại nhóm:** bạn bè thân
+- **Chuyến đi được nhắc tới:** Đài Loan, 3 người, 6 ngày
+
+## Ghi chú gốc
 
 > **Quy ước bản ghi:** giữ đúng thứ tự và nội dung của bản gỡ băng tự động, không tóm tắt, không sắp xếp lại, không sửa từ. Chỉ làm hai việc: (1) đổi nhãn tên người thành **PV** (người phỏng vấn) / **NTG** (người tham gia); (2) thay tên người trong câu nói bằng `[tên]` và bỏ mốc thời gian của Gemini. Còn lại giữ nguyên, kể cả lỗi nhận dạng giọng nói.
 
@@ -173,3 +167,10 @@
 **PV:** Cảm ơn chị rất nhiều đã tham gia buổi phỏng vấn hôm nay, em đã thu thập đủ thông tin cần thiết để phát triển sản phẩm tốt hơn.
 
 **NTG:** Ok em, cảm ơn em!
+
+## Hành vi quan sát được
+
+
+
+## Điều bất ngờ
+
