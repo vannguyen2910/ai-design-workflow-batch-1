@@ -6,12 +6,14 @@
 
 ## The short version
 
-1. **The maths is not the main problem. Reconstructing what happened is.** People leave a quick trace when they pay, then rebuild the real record later, often entering it twice.
-2. **The hardest fact to recover is who took part in each expense.** Receipts don't show it, and it gets harder when people come and go.
+1. **The end-of-trip tally is the clearest pain for the person who does it.** They gather scattered records, then calculate by hand or with formulas. Most people record expenses twice, though not everyone minds.
+2. **Uneven participation makes the tally harder.** Receipts don't show who took part, and the calculation changes when people come and go.
 3. **Most groups pay each other back within days.** What hurts is asking for the money and checking who has paid.
 4. **An app has to win over the whole group, not one person.** Extra installs, and friends who don't feel the need, stop adoption.
 
-**Suggested focus:** help a group record an expense *and who was in it* within seconds, without everyone having to install something.
+**Suggested focus:** make it easier to work out who owes what, especially when not everyone took part in everything. See [problem-frame.md](problem-frame.md).
+
+*Corrected 2027-01-01: an earlier version said the maths was not the main problem. S01 and S03 both name calculation as their worst step.*
 
 ## Who we heard from
 
@@ -51,9 +53,11 @@ The trace may be a phone note, paper bill, chat photo or bank memo. It is later 
 - **Cash and street food are the weak spot**, because they leave no trace. S03 and P03's Thailand group noted these specifically. P06's group forgot them.
 - **Exception:** P05 logs seconds after paying. P02 also writes a note at once, but partly because Splitwise's free plan limits daily entries.
 
+**How much it hurts varies.** P06 finds the rebuild exhausting, but S03 says the extra note doesn't bother them. Asked for the worst step, S01 and S03 both pointed to the calculation instead.
+
 **So what:** make the first step tiny and let details come later. Don't demand a complete form at the moment of payment.
 
-### 2. "Who was in on this?" is the hardest information to recover
+### 2. "Who was in on this?" makes the tally harder
 **Varying participation in 6 of 8:** P01, P03, P04, P05, P06, S03. It caused clear extra work for P03, P06 and S03.
 
 > "bill thì có món với tiền chứ làm gì ghi ai ăn"

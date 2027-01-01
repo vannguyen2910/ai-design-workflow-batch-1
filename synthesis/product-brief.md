@@ -2,12 +2,13 @@
 
 **Status:** Draft for discussion
 **Written by:** AI
-**Based on:** [interview-synthesis.md](interview-synthesis.md) (8 interviews; Q01 excluded)
+**Based on:** [problem-frame.md](problem-frame.md) and [interview-synthesis.md](interview-synthesis.md) (8 interviews; Q01 excluded)
+**Note:** the problem was reframed on 2027-01-01. Quick capture is one idea for solving it and hasn't been compared with others yet.
 **Labels:** *[evidence]* comes from the interviews. *[bet]* is our assumption and needs testing.
 
 ## Problem
 
-On a group trip, nobody wants to stop and fill in a form after paying. So people leave a rough trace, such as a note, a bill photo or a bank memo, and someone rebuilds the record later. The hardest part to rebuild is **who took part in each expense**, because receipts don't show it. *[evidence: P03, P06, S03]*
+After a group trip, whoever does the tally has to **work out who owes what from scattered records**. *[evidence: S01, S03, P06]* It gets harder when not everyone took part in everything, and receipts don't show who did. *[evidence: P06, S03]*
 
 > "bill thì có món với tiền chứ làm gì ghi ai ăn"
 > *"a bill shows dishes and prices; it doesn't say who ate"* (P06)
@@ -19,7 +20,9 @@ On a group trip, nobody wants to stop and fill in a form after paying. So people
 **Also served:** everyone else, who needs to add an expense, understand their balance and pay.
 **Not a priority:** small, stable groups that settle on the spot (like P03). They already manage well.
 
-## The idea
+## The idea *[bet]*
+
+Recording participants early should make the tally at the end much easier.
 
 **Save an expense in seconds, finish it when you have time, and never have to guess who was there.**
 
@@ -58,6 +61,7 @@ Starting targets for a prototype test with 5–6 people. They are judgement call
 
 | Risk | How to test it |
 |---|---|
+| Tricount already solves this well enough | Ask keepers to re-enter a past trip in it and note what falls short |
 | People still won't record anything in the moment | Use the prototype during a real day out, then compare it with actual spending |
 | Keepers prefer their spreadsheet (S03 loves theirs) | Rebuild the same past trip both ways, side by side |
 | Pre-selected names go unchecked and create wrong splits | Include expenses with absent people and see who notices |
@@ -72,4 +76,4 @@ Starting targets for a prototype test with 5–6 people. They are judgement call
 
 ## Next step
 
-Sketch and test the riskiest flow first: **capture an expense → adjust who was in → finish it later.**
+Find out where existing apps fall short for keepers, then compare a few ideas. If quick capture still looks strongest, prototype **capture an expense → adjust who was in → finish it later.**
