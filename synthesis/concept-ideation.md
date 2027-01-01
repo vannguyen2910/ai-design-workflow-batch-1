@@ -1,6 +1,6 @@
 # Group expense splitting: concept ideation
 
-**Status:** Assumed; no concept chosen yet · **Date:** 2027-01-01
+**Status:** Assumed; C-01 chosen to explore first · **Date:** 2027-01-01
 **Written by:** AI; direction and picks by the designer
 **Cites:** [problem-frame.md](problem-frame.md), [interview-synthesis.md](interview-synthesis.md) (8 interviews; Q01 excluded)
 **Method:** `concept-ideation` skill from the design knowledge base
@@ -119,7 +119,7 @@ Three concepts aim to spare the keeper from rebuilding the trip. **Recommended t
 
 | ID | Decision | Status |
 |---|---|---|
-| DL-new-4 | Which concept, or concepts, to test first | Open; waiting for the designer |
+| DL-new-4 | Explore C-01 first. See the [storyboard guide](storyboard-session-guide.md) and [user flow](user-flow.md) | Assumed; chosen by the designer, not yet tested |
 
 ## Open questions
 
